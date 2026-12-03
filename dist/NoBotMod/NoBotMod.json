@@ -1,1 +1,1 @@
-﻿{"id":"NoBotMod","name":"缺人时不补人机","version":"1.1.0","author":"TenkinMori","description":"在自定义房间缺人时不自动补充人机，直接开局。","permissions":529,"sdkVersion":"3.1.1","dependencies":[]}
+﻿{"id":"NoBotMod","name":"缺人时不补人机","version": "1.2.4","author":"TenkinMori","description":"在自定义房间里控制是否补全人机：房间界面左侧可切换 是/否，选择会被记住。","permissions":2577,"sdkVersion":"3.1.1","dependencies":[],"enabled":true,"platforms":["windows"]}
